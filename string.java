@@ -109,30 +109,44 @@ public class string {
             }
 
 
-/* 
+
         // immutability of strings
-            String str3 = "hello";
-            str3.concat(" world");
-            System.out.println(str3); // hello
+            String str8 = "hello";
+            str8.concat(" world");
+            System.out.println(str8); // hello
 
             // reasignment of the string variable to the new string
 
-            String str4 = str3.concat(" world");
-            System.out.println(str3); // hello
-            System.out.println(str4); // hello world
+            String str9 = str8.concat(" world");
+            System.out.println(str8); // hello
+            System.out.println(str9); // hello world
 
             // reference assignments
 
-            String str5 = "hello";
-            String str6 = str5;
-            System.out.println(str5); // hello
-            System.out.println(str6); // hello
+            String str10 = "hello";
+            String str11 = str10;
+            System.out.println(str10); // hello
+            System.out.println(str11); // hello
 
-            str5 = "world";
-            System.out.println(str5); // world
-            System.out.println(str6); // hello
+            str10 = "world";
+            System.out.println(str10); // world
+            System.out.println(str11); // hello
 
-            */
+
+        // string formatting
+            String name1 = "nagulan";
+            int age = 25;
+            String formattedString = String.format("My name is %s and I am %d years old.", name1, age);
+            System.out.println(formattedString); // My name is nagulan and I am 25 years old.
+
+           //control decimal places
+            double pi = 3.14159265359;
+            String formattedPi = String.format("%.2f", pi);
+            System.out.println(formattedPi); // 3.14
+
+           
+
+            
 
     }
 }
