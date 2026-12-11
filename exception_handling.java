@@ -105,3 +105,5 @@ Use try-with-resources	                 : Reliable cleanup
 Protect sensitive information	         : Better security
 Validate inputs early	                 : Protect application state
 Log useful context	                     : Easier production debugging */
+
+// Practicing GitHub commit workflow
